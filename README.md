@@ -1,30 +1,23 @@
+![Zakaria Lechguer — Data engineering & software. Three streams of records feed a database and emerge as structured datasets.](./assets/header.png)
 
-<img src="./assets/header.svg" width="100%" alt="Zakaria Lechguer — Data engineering and software"/>
+**Morocco** · [GitHub repositories](https://github.com/Lechguer?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/zakaria-lechguer-3213ab289)
 
-<sub>BASED IN MOROCCO</sub>
+## About me
 
-[LinkedIn](https://www.linkedin.com/in/zakaria-lechguer-3213ab289) · [Repositories](https://github.com/Lechguer?tab=repositories)
+I like tracing a dataset from its source to the query that answers a real question. I work with Python and SQL and care about how each step in a pipeline shapes the result. Away from the keyboard, I enjoy photography, books, and exploring new places.
 
-I like working with data, understanding how systems behave,
-and figuring out how their different parts fit together.
+## Tech stack
 
-Outside of code, I enjoy photography, books and exploring new places.
+- 🗄️ **Data & databases** · Python, SQL, PostgreSQL, MySQL
+- 💻 **Programming languages** · Java, C, C++
+- 🛠️ **Development tools** · Docker, Git
 
-<br/>
+## Featured project · RifAccess
 
-### Technical interests
+[![Illustration of a rural road connecting a hillside village to a school and clinic in Morocco’s Rif region.](./assets/rifaccess.png)](https://github.com/Lechguer/RifAccess)
 
-**Data systems**  
-Databases, data pipelines and reliability.
+How far is the nearest school or health centre from a rural village in northern Morocco? My teammates and I built RifAccess to explore that question. Our pipeline combines census records, road networks, and facility locations in PostGIS. An interactive map lets readers compare access across communes in Tanger-Tétouan-Al Hoceïma.
 
-**Software systems**  
-Architecture, algorithms and backend development.
+[Explore RifAccess on GitHub →](https://github.com/Lechguer/RifAccess)
 
-### Toolbox
-
-`Python` `SQL` `PostgreSQL` `MySQL`  
-`Java` `C` `C++` `Docker` `Git`
-
----
-
-<sub>Open to internship opportunities and collaborations.</sub>
+<img src="./assets/footer.png" width="100%" alt="">
