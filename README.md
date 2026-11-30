@@ -1,218 +1,185 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=250&section=header&text=Zakaria%20Lechguer&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Data%20and%20Software%20Engineering%20%40%20INSEA%2C%20Rabat&descAlignY=60&descSize=17" width="100%"/>
-</div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=620&lines=Hey+there!+I'm+Zakaria+%F0%9F%91%8B;Data+%26+Software+Engineering+%40+INSEA;Building+at+the+intersection+of+data+%26+code;Always+learning%2C+always+building+%F0%9F%9A%80)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:142B40,100:164E63&height=180&section=header&text=Zakaria%20Lechguer&fontSize=42&fontColor=F8FAFC&fontAlignY=40&desc=Data%20%26%20Software%20Engineering%20%7C%20INSEA&descSize=15&descAlignY=65" width="100%"/>
 
-</div>
+# From raw data to reliable systems.
+
+**Engineering Student · Aspiring Data Engineer · Morocco**
 
 <br/>
 
-<div align="center">
-
-[![Profile Views](https://komarev.com/ghpvc/?username=Lechguer&label=Profile%20Views&color=FF6B9D&style=for-the-badge)](https://github.com/Lechguer)
-[![GitHub followers](https://img.shields.io/github/followers/Lechguer?label=Followers&style=for-the-badge&color=C084FC&labelColor=1a1a2e)](https://github.com/Lechguer?tab=followers)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-lechguer-3213ab289)
-[![Open to Work](https://img.shields.io/badge/Open%20to-Internships%20✦%20Collabs-00C9A7?style=for-the-badge&logoColor=white)](https://github.com/Lechguer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/zakaria-lechguer-3213ab289)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lechguer)
+![Internships](https://img.shields.io/badge/Open_to-Internships-0D1117?style=for-the-badge&logoColor=white&labelColor=164E63)
 
 </div>
 
 ---
 
-<img align="right" alt="coding gif" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+## 01 / About me
 
-## 🧑‍💻 About Me
+I'm a Data & Software Engineering student at **INSEA** 
+(National Institute of Statistics and Applied Economics), Morocco.
 
-```python
-zakaria = {
-  "🎓 school"   : "INSEA, Rabat 🇲🇦",
-  "📚 program"  : "Data & Software Engineering",
-  "🔭 working"  : "data pipelines, algorithms & UIs",
-  "🌱 learning" : "Python data stack · SQL deep-dives",
-  "💡 interests": ["Databases", "Algorithms", "Web Dev"],
-  "🤝 open_to"  : ["Internships", "Collabs", "Projects"],
-  "⚡ fun_fact" : "A clean login page = a clean mind 🔐"
-}
+I'm interested in how data moves through systems, how it is 
+stored and processed, and how engineering decisions affect 
+the reliability and performance of applications.
+
+My primary focus is **Data Engineering**, supported by a 
+foundation in software development, algorithms and databases.
+
+- **Education:** Data & Software Engineering — INSEA, Rabat.
+- **Focus:** Data pipelines, databases and system architecture.
+- **Currently:** Building projects and studying data-intensive systems.
+- **Looking for:** Internships and meaningful collaborations.
+
+---
+
+## 02 / Engineering focus
+
+<div align="center">
+
+```mermaid
+flowchart LR
+    A["Data Sources"] --> B["Ingestion"]
+    B --> C["Processing"]
+    C --> D["Storage"]
+    D --> E["Applications"]
+    
+    F["Quality & Reliability"] -.-> B
+    F -.-> C
+    F -.-> D
 ```
 
-<br clear="right"/>
+</div>
+
+My goal is to understand the entire data lifecycle — not 
+just individual tools.
+
+| Domain | Areas of interest |
+| :--- | :--- |
+| Data Engineering | ETL/ELT, data pipelines, data quality |
+| Databases | SQL, data modeling, transactions, ACID |
+| System Design | Reliability, scalability, maintainability |
+| Software Engineering | Algorithms, OOP, backend development |
+| Geospatial Data | Spatial databases, geographic analysis |
 
 ---
 
-<div align="center">
+## 03 / Technical toolkit
 
-## 💬 Languages & Proficiency
+### Programming & query languages
 
-<div align="center">
+![Languages](https://skillicons.dev/icons?i=python,c,cpp,java,js&theme=dark)
 
-<table>
-  <tr>
-    <th>Language</th>
-    <th>Icon</th>
-    <th>Level</th>
-    <th>Proficiency</th>
-  </tr>
-  <tr>
-    <td><b>C</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40"/></td>
-    <td>🟡 Intermediate</td>
-    <td><img src="https://progress-bar.xyz/70/?width=200&color=667eea&bgColor=1a1b27"/></td>
-  </tr>
-  <tr>
-    <td><b>C++</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40"/></td>
-    <td>🟡 Intermediate</td>
-    <td><img src="https://progress-bar.xyz/65/?width=200&color=667eea&bgColor=1a1b27"/></td>
-  </tr>
-  <tr>
-    <td><b>Python</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/></td>
-    <td>🟡 Intermediate</td>
-    <td><img src="https://progress-bar.xyz/70/?width=200&color=3776AB&bgColor=1a1b27"/></td>
-  </tr>
-  <tr>
-    <td><b>JavaScript</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/></td>
-    <td>🟠 Elementary</td>
-    <td><img src="https://progress-bar.xyz/45/?width=200&color=F7DF1E&bgColor=1a1b27"/></td>
-  </tr>
-  <tr>
-    <td><b>Java</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40"/></td>
-    <td>🟠 Elementary</td>
-    <td><img src="https://progress-bar.xyz/40/?width=200&color=ED8B00&bgColor=1a1b27"/></td>
-  </tr>
-  <tr>
-    <td><b>SQL</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40"/></td>
-    <td>🟡 Intermediate</td>
-    <td><img src="https://progress-bar.xyz/65/?width=200&color=336791&bgColor=1a1b27"/></td>
-  </tr>
-  <tr>
-    <td><b>HTML5</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/></td>
-    <td>🟡 Intermediate</td>
-    <td><img src="https://progress-bar.xyz/65/?width=200&color=E34F26&bgColor=1a1b27"/></td>
-  </tr>
-  <tr>
-    <td><b>CSS3</b></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/></td>
-    <td>🟡 Intermediate</td>
-    <td><img src="https://progress-bar.xyz/60/?width=200&color=1572B6&bgColor=1a1b27"/></td>
-  </tr>
-</table>
+`Python` · `SQL` · `C` · `C++` · `Java` · `JavaScript`
 
-</div>
+### Databases & development tools
 
+![Tools](https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,vscode&theme=dark)
+
+`PostgreSQL` · `MySQL` · `PostGIS` · `Docker` · `Git`
+
+### Web development
+
+![Web](https://skillicons.dev/icons?i=html,css,js&theme=dark)
+
+`HTML` · `CSS` · `JavaScript`
 
 ---
 
-## 🗂️ Featured Projects
+## 04 / Selected projects
 
-<div align="center">
+### RifAccess
 
-| 🚀 Project | 📝 Description | 🔧 Stack |
-|:-----------|:---------------|:---------|
-| [🗄️ SQL Employee Database](https://github.com/Lechguer/SQL-EMPLOYEE-DATABASE) | Relational DB with complex queries, joins & aggregations | `SQL` |
-| [🎮 Hangman Game](https://github.com/Lechguer/Hangman_Game) | Classic word-guessing game built from scratch | `C` |
-| [📅 Day of the Week](https://github.com/Lechguer/Find-day-of-the-week-for-a-given-date) | Algorithm to compute the weekday for any date | `C` |
-| [🌐 HTML · CSS · JS Projects](https://github.com/Lechguer/HTML-CSS-projects) | Handcrafted frontend mini-projects collection | `HTML` `CSS` `JS` |
+> Geospatial data and rural accessibility in Morocco.
 
-</div>
+A collaborative engineering project exploring accessibility
+to essential education and healthcare services in rural areas.
+
+The project focuses on collecting, integrating and analyzing
+geospatial data to support better territorial decisions.
+
+**Technical challenges:**
+
+- Integrating heterogeneous data sources.
+- Cleaning and matching geographic records.
+- Managing missing or inconsistent coordinates.
+- Working with spatial databases.
+- Analyzing accessibility to essential services.
+
+**Stack:** `Python` `PostgreSQL` `PostGIS` `OpenStreetMap`
+
+![Status](https://img.shields.io/badge/Status-In_development-38BDF8?style=flat-square&labelColor=0D1117)
+
+### Other projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [SQL Employee Database](https://github.com/Lechguer/SQL-EMPLOYEE-DATABASE) | Relational databases, joins, aggregations and complex queries. | `SQL` |
+| [Hangman Game](https://github.com/Lechguer/Hangman_Game) | A classic game focused on programming logic and problem solving. | `C` |
+| [Calendar Algorithm](https://github.com/Lechguer/Find-day-of-the-week-for-a-given-date) | Algorithm for determining the weekday of a given date. | `C` |
+| [Frontend Experiments](https://github.com/Lechguer/HTML-CSS-projects) | A collection of web development experiments. | `HTML` `CSS` `JS` |
 
 ---
 
-## 📊 GitHub Stats
+## 05 / Currently exploring
+
+I'm developing a deeper understanding of the principles 
+behind modern data systems.
+
+- [x] Relational database fundamentals
+- [x] SQL joins, CTEs and window functions
+- [ ] Database internals and transaction management
+- [ ] Designing reliable data pipelines
+- [ ] Data modeling and warehousing
+- [ ] Distributed data processing
+- [ ] Workflow orchestration
+- [ ] Cloud data engineering
+
+### On my bookshelf
+
+| Book | Focus |
+| :--- | :--- |
+| Designing Data-Intensive Applications | Data systems and architecture |
+| Learning SQL | Relational databases and SQL |
+
+---
+
+## 06 / GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Lechguer&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=FF6B9D&icon_color=C084FC&text_color=ffffff" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lechguer&layout=compact&theme=radical&hide_border=true&langs_count=6&bg_color=0d1117&title_color=FF6B9D&text_color=ffffff" height="170"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Lechguer&theme=radical&hide_border=true&background=0d1117&ring=FF6B9D&fire=FFD700&currStreakLabel=C084FC)](https://git.io/streak-stats)
-
-</div>
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Lechguer&theme=react-dark&bg_color=0d1117&color=FF6B9D&line=C084FC&point=FFD700&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lechguer&bg_color=0d1117&color=94a3b8&line=38bdf8&point=f8fafc&area=true&hide_border=true&hide_title=true" width="100%"/>
 
 </div>
 
 ---
 
----
+## 07 / Beyond the code
 
-## 📅 My Journey
+I value curiosity, continuous learning and understanding 
+why systems work the way they do.
 
-```
-2023 ──────────────────────────────────────────────────────► 2026
-  │
-  ├─ 🎓  Joined INSEA · Data & Software Engineering
-  │
-  ├─ 💻  First steps in C — algorithms, logic, data structures
-  │
-  ├─ 🗄️  Dived into SQL — relational databases & complex queries
-  │
-  ├─ 🌐  Explored the web — HTML · CSS · JS projects
-  │
-  ├─ 🎮  Built Hangman Game in C — pure logic, no libs
-  │
-  └─ 🚀  Now: deepening Python & data engineering fundamentals
-```
-
----
-
-## 🎯 2026 Goals
-
-<div align="center">
-
-| Goal | Status |
-|------|--------|
-| 🐍 Master Python data stack (pandas, NumPy, matplotlib) | 🔄 In Progress |
-| 🗃️ Build a full data pipeline project end-to-end | 📋 Planned |
-| ⚙️ Learn a backend framework (Flask or FastAPI) | 📋 Planned |
-| 🤝 Land a first internship in data / software engineering | 🎯 Target |
-| ⭐ Reach 10 GitHub stars across repos | 🔄 In Progress |
-| 📝 Write my first technical blog post | 📋 Planned |
-
-</div>
-
----
-
-## 💬 Random Dev Quote
-
-<div align="center">
-
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)](https://github.com/piyushsuthar/github-readme-quotes)
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zakaria%20Lechguer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-lechguer-3213ab289)
-[![GitHub](https://img.shields.io/badge/GitHub-@Lechguer-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lechguer)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi!-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
-
-</div>
+Beyond technology, I'm interested in reading, photography,
+travel and discovering different cultures.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&text=Thanks%20for%20visiting&fontSize=20&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%"/>
+### Let's build something meaningful.
+
+I'm open to internships, collaborative projects and
+conversations about data and software engineering.
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-164E63?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zakaria-lechguer-3213ab289)
+
+<br/>
+
+*Understand the system. Build with purpose.*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:142B40,100:164E63&height=12&section=footer" width="100%"/>
 
 </div>
-
-
