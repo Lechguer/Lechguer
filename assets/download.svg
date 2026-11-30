@@ -1,0 +1,46 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#83b7bf" stroke-opacity=".07"></path>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="320" rx="8" fill="#101923"></rect>
+  <rect width="1000" height="320" rx="8" fill="url(#grid)"></rect>
+
+  <g font-family="monospace" fill="#83b7bf">
+    <text x="50" y="48" font-size="12" letter-spacing="4">PERSONAL INDEX / MA</text>
+    <text x="950" y="292" font-size="12" text-anchor="end">ZL / 01</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#e6edf3" font-weight="bold" font-size="64" letter-spacing="-2">
+    <text x="46" y="133">Zakaria</text>
+    <text x="46" y="205">Lechguer.</text>
+  </g>
+
+  <text x="50" y="244" font-family="monospace" font-size="18" fill="#a0aebd">Data engineering &amp; software</text>
+  <path d="M50 276H130" stroke="#83b7bf" stroke-width="3"></path>
+
+  <g fill="none" stroke="#83b7bf" stroke-width="1.5">
+    <ellipse cx="785" cy="150" rx="155" ry="115" opacity=".2" stroke-dasharray="3 9"></ellipse>
+    <path d="M685 105L785 50L885 105L785 160Z
+             M685 105V205L785 260L885 205V105
+             M785 160V260" opacity=".8"></path>
+    <path d="M685 155L785 210L885 155
+             M685 205L785 150L885 205
+             M785 50V150" opacity=".25"></path>
+    <path d="M630 250H665L685 275H925
+             M900 50H935V95" opacity=".4"></path>
+  </g>
+
+  <g fill="#83b7bf">
+    <circle cx="685" cy="105" r="4"></circle>
+    <circle cx="785" cy="50" r="4"></circle>
+    <circle cx="885" cy="105" r="4"></circle>
+    <circle cx="785" cy="160" r="4"></circle>
+    <circle cx="685" cy="205" r="4"></circle>
+    <circle cx="885" cy="205" r="4"></circle>
+    <circle cx="785" cy="260" r="4"></circle>
+  </g>
+</svg>
