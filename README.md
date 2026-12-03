@@ -8,7 +8,7 @@
 
 <img src="./assets/about-and-stack.svg" width="100%" alt="About me and tech stack. Interests and technologies are listed in the text version below.">
 
-<a href="https://github.com/Lechguer/RifAccess"><img src="./assets/rifaccess.svg" width="100%" alt="Explore RifAccess on GitHub. A layered map illustrates rural access to schools and healthcare."></a>
+<img src="./assets/rifaccess.svg" width="100%" alt="RifAccess. A layered map illustrates rural access to schools and healthcare.">
 
 <img src="./assets/footer.svg" width="100%" alt="Build useful systems, learn continuously, and explore the world along the way.">
 
@@ -39,7 +39,7 @@ I’m an engineering student interested in building reliable data systems and so
 
 My teammates and I built RifAccess to study access to schools and healthcare in rural communities across Morocco’s Tanger-Tétouan-Al Hoceïma region. We combine village locations, road networks, and facility data in a map that helps compare access across communes.
 
-[Explore RifAccess on GitHub](https://github.com/Lechguer/RifAccess)
+*The repository is private for now and will be published soon.*
 
 *Build useful systems, learn continuously, and explore the world along the way.*
 
