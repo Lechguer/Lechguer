@@ -8,7 +8,9 @@
 
 <img src="./assets/about-and-stack.svg" width="100%" alt="About me and tech stack. Interests and technologies are listed in the text version below.">
 
-<img src="./assets/rifaccess.svg" width="100%" alt="RifAccess. A layered map illustrates rural access to schools and healthcare.">
+<a href="https://github.com/Lechguer/RifAccess"><img src="./assets/rifaccess.svg" width="100%" alt="Explore RifAccess on GitHub. A layered map illustrates rural access to schools and healthcare."></a>
+
+<a href="https://github.com/Lechguer/Github_Ecosystem_Analytics"><img src="./assets/github-ecosystem.svg" width="100%" alt="Explore GitHub Ecosystem Analytics on GitHub. Bronze, silver and gold data layers feed a star schema."></a>
 
 <img src="./assets/footer.svg" width="100%" alt="Build useful systems, learn continuously, and explore the world along the way.">
 
@@ -39,7 +41,13 @@ I’m an engineering student interested in building reliable data systems and so
 
 My teammates and I built RifAccess to study access to schools and healthcare in rural communities across Morocco’s Tanger-Tétouan-Al Hoceïma region. We combine village locations, road networks, and facility data in a map that helps compare access across communes.
 
-*The repository is private for now and will be published soon.*
+[Explore RifAccess on GitHub](https://github.com/Lechguer/RifAccess)
+
+## Featured project · GitHub Ecosystem Analytics
+
+An end-to-end ELT pipeline that extracts activity data from the GitHub REST API for `duckdb`, `dbt-core` and `airflow`, models it into a star schema in PostgreSQL with dbt (SCD Type 2, incremental facts, 33 tests), and orchestrates everything with Dagster and GitHub Actions CI.
+
+[Explore GitHub Ecosystem Analytics on GitHub](https://github.com/Lechguer/Github_Ecosystem_Analytics)
 
 *Build useful systems, learn continuously, and explore the world along the way.*
 
