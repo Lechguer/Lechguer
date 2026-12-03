@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="56" viewBox="0 0 232 56" role="img" aria-label="Open to Internships">
+  <style>.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.b{transition:.2s}</style>
+  <rect x="1" y="6" width="230" height="44" rx="10" fill="#0c1826" stroke="#3a5068" stroke-width="1.2"/>
+  <g transform="translate(18,16)" fill="none" stroke="#cfe9f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="22" height="16" rx="2.5" stroke="#5fe3f5"/><path d="M8 6V3h8v3M1 13h22M12 12v3" stroke="#5fe3f5"/></g>
+  <text x="52" y="34" class="t" font-size="16" fill="#e8eef4">Open to Internships</text>
+  
+</svg>

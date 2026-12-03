@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="56" viewBox="0 0 146 56" role="img" aria-label="GitHub">
+  <style>.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.b{transition:.2s}</style>
+  <rect x="1" y="6" width="144" height="44" rx="10" fill="#0c1826" stroke="#3a5068" stroke-width="1.2"/>
+  <g transform="translate(18,16)" fill="none" stroke="#cfe9f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="4" r="3"/><circle cx="5" cy="20" r="3"/><circle cx="19" cy="8" r="3"/><path d="M5 7v10M19 11c0 5-6 5-12 7"/></g>
+  <text x="52" y="34" class="t" font-size="16" fill="#e8eef4">GitHub</text>
+  <path d="M116 34l8-8m-6 0h6v6" stroke="#cfe9f5" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+</svg>

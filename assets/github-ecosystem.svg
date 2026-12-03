@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="305" viewBox="0 0 1200 305" role="img" aria-label="GitHub Ecosystem Analytics — end-to-end ELT pipeline with dbt, PostgreSQL and Dagster">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08131f"/><stop offset="1" stop-color="#0b1a29"/></linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b3d1e"/><stop offset="1" stop-color="#3a2212"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d6b7a"/><stop offset="1" stop-color="#2b3540"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6a1c"/><stop offset="1" stop-color="#3e3010"/></linearGradient>
+    <filter id="b"><feGaussianBlur stdDeviation="5"/></filter>
+    <style>
+      .s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
+      .up{fill:none;stroke:#7ff0ff;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:4 14;animation:u 1.6s linear infinite}
+      @keyframes u{to{stroke-dashoffset:18}}
+      .link{stroke:#ffe7a3;stroke-width:2.5;opacity:.85}
+      .fact{animation:pl 2.4s ease-in-out infinite}
+      @keyframes pl{50%{opacity:.6}}
+      .chip rect{fill:#0d1b2a;stroke:#3d5770}
+      .ic{fill:none;stroke:#dce8f2;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="1200" height="305" fill="url(#bg)"/>
+  <rect x="48" y="28" width="1104" height="268" rx="16" fill="#0a1724" stroke="#2c7d92" stroke-width="1.5"/>
+  <!-- badge -->
+  <rect x="82" y="13" width="245" height="32" rx="16" fill="#0d2230" stroke="#3aa8bd"/>
+  <path d="M110 20l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z" fill="none" stroke="#7ff0ff" stroke-width="1.5"/>
+  <text x="130" y="35" class="s" font-size="14" letter-spacing="2.5" fill="#dff6fb">FEATURED PROJECT</text>
+  <!-- title -->
+  <g fill="none" stroke="#9ee9f7" stroke-width="3" stroke-linecap="round">
+    <path d="M100 86L84 72M100 86l18-14M100 86v18"/>
+    <circle cx="100" cy="86" r="6" fill="#0a1724"/><circle cx="82" cy="70" r="5" fill="#0a1724"/><circle cx="120" cy="70" r="5" fill="#0a1724"/><circle cx="100" cy="106" r="5" fill="#0a1724"/>
+  </g>
+  <text x="136" y="100" class="s" font-size="34" font-weight="500" fill="#f0f5f9">GitHub Ecosystem Analytics</text>
+  <text class="s" font-size="19" fill="#dfe8f0"><tspan x="76" y="140">An end-to-end ELT pipeline that turns GitHub</tspan><tspan x="76" y="165">API activity from duckdb, dbt-core and airflow</tspan><tspan x="76" y="190">into a tested star schema in PostgreSQL, and</tspan><tspan x="76" y="215">reveals how open-source communities work.</tspan></text>
+  <!-- chips -->
+  <g class="chip s" font-size="13" fill="#e6eef5">
+    <rect x="76" y="244" width="160" height="30" rx="15"/><g class="ic"><ellipse cx="96" cy="254" rx="7" ry="2.6"/><path d="M89 254v8c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-8"/></g><text x="112" y="264">Python · dbt · SQL</text>
+    <rect x="248" y="244" width="168" height="30" rx="15"/><path class="ic" d="M270 251l2 4.2 4.6.6-3.3 3.2.8 4.6-4.1-2.2-4.1 2.2.8-4.6-3.3-3.2 4.6-.6z"/><text x="286" y="264">Star schema · SCD2</text>
+    <rect x="428" y="244" width="128" height="30" rx="15"/><path class="ic" stroke="#5fe3f5" d="M442 259l4 4 8-9"/><text x="462" y="264">33 tests · CI</text>
+  </g>
+
+  <!-- medallion layers (isometric) -->
+  <g transform="translate(775,170)">
+    <!-- bronze -->
+    <g transform="matrix(1,.32,-1.15,.32,0,62)">
+      <rect x="-72" y="-72" width="144" height="144" rx="6" fill="url(#bronze)" stroke="#d08a4e" stroke-width="1.2"/>
+      <g fill="#e8a46a" opacity=".55"><rect x="-55" y="-50" width="40" height="5"/><rect x="-55" y="-38" width="60" height="5"/><rect x="-55" y="-26" width="30" height="5"/><rect x="-55" y="-14" width="52" height="5"/><rect x="10" y="-50" width="45" height="5"/><rect x="10" y="-38" width="30" height="5"/></g>
+      <text x="-55" y="45" class="m" font-size="14" fill="#ffd2a8">raw · JSONB</text>
+    </g>
+    <!-- silver -->
+    <g transform="matrix(1,.32,-1.15,.32,0,14)">
+      <rect x="-72" y="-72" width="144" height="144" rx="6" fill="url(#silver)" fill-opacity=".85" stroke="#c9d4de" stroke-width="1.2"/>
+      <g stroke="#dfe7ee" stroke-width="1" opacity=".5"><path d="M-60 -40h120M-60 -20h120M-60 0h120M-20 -55v60M20 -55v60"/></g>
+      <text x="-55" y="45" class="m" font-size="14" fill="#eef3f7">staging</text>
+    </g>
+    <!-- gold with star schema -->
+    <g transform="matrix(1,.32,-1.15,.32,0,-36)">
+      <rect x="-72" y="-72" width="144" height="144" rx="6" fill="url(#gold)" stroke="#f5d47a" stroke-width="1.4"/>
+      <path class="link" d="M0 0L-42 -42M0 0L42 -42M0 0L-42 42M0 0L42 42"/>
+      <rect class="fact" x="-16" y="-16" width="32" height="32" rx="4" fill="#ffd56b"/>
+      <g fill="#fff4cf"><circle cx="-42" cy="-42" r="11"/><circle cx="42" cy="-42" r="11"/><circle cx="-42" cy="42" r="11"/><circle cx="42" cy="42" r="11"/></g>
+      <text x="-62" y="66" class="m" font-size="13" fill="#fff1c4">marts</text>
+    </g>
+    <!-- upward data flow -->
+    <path class="up" d="M-95 52V2"/><path class="up" d="M95 52V2" style="animation-delay:.5s"/>
+    <path class="up" d="M-95 4V-46" style="animation-delay:.8s"/><path class="up" d="M95 4V-46" style="animation-delay:.3s"/>
+  </g>
+  <!-- glow -->
+  <ellipse cx="775" cy="250" rx="150" ry="18" fill="#2bb8d8" opacity=".18" filter="url(#b)"/>
+
+  <!-- right features -->
+  <line x1="940" y1="60" x2="940" y2="264" stroke="#203547"/>
+  <g class="s" font-size="15" fill="#e3ecf3">
+    <g class="ic" transform="translate(965,66)"><path d="M3 4h20M3 12h14M3 20h8"/><path d="M21 14v10M17 20l4 4 4-4"/></g>
+    <text x="1022" y="79">Incremental &amp;</text><text x="1022" y="100">Idempotent ELT</text>
+    <line x1="960" y1="120" x2="1128" y2="120" stroke="#203547"/>
+    <g class="ic" transform="translate(965,140)"><rect x="9" y="9" width="8" height="8"/><circle cx="3" cy="3" r="2.5"/><circle cx="23" cy="3" r="2.5"/><circle cx="3" cy="23" r="2.5"/><circle cx="23" cy="23" r="2.5"/><path d="M5 5l4 4M21 5l-4 4M5 21l4-4M21 21l-4-4"/></g>
+    <text x="1022" y="151">Dimensional</text><text x="1022" y="172">Modeling (dbt)</text>
+    <line x1="960" y1="192" x2="1128" y2="192" stroke="#203547"/>
+    <g class="ic" transform="translate(965,212)"><circle cx="4" cy="13" r="3.5"/><circle cx="22" cy="4" r="3.5"/><circle cx="22" cy="22" r="3.5"/><path d="M7.5 12l11-6.5M7.5 14l11 6.5"/></g>
+    <text x="1022" y="223">Dagster</text><text x="1022" y="244">Orchestration</text>
+  </g>
+</svg>
