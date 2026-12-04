@@ -1,45 +1,62 @@
-<img src="./assets/header.svg" width="100%" alt="Zakaria Lechguer, Data and Software Engineering student at INSEA, Rabat, Morocco. Open to internships.">
+<div align="center">
+  <img src="./assets/header.svg" alt="Zakaria Lechguer — Data and Software Engineering student at INSEA, open to internships" width="100%" />
 
-<a href="https://www.linkedin.com/in/zakaria-lechguer-3213ab289"><img src="./assets/btn-linkedin.svg" height="48" alt="Connect with Zakaria on LinkedIn"></a>
-<a href="https://github.com/Lechguer"><img src="./assets/btn-github.svg" height="48" alt="View Zakaria on GitHub"></a>
+  <br />
 
-<img src="./assets/about.svg" width="100%" alt="About Zakaria. Engineering student building reliable data systems and meaningful software. Focus: data engineering, software development, geospatial data, data analysis.">
+  [LinkedIn](https://www.linkedin.com/in/zakaria-lechguer-3213ab289) · [GitHub](https://github.com/Lechguer) · [Featured projects](#selected-projects)
+</div>
 
-<img src="./assets/stack.svg" width="100%" alt="Tech stack. Languages: Python, C, C++, Java, JavaScript. Data and databases: PostgreSQL, MySQL, SQL, QGIS. Tools: Docker, Git, GitHub, VS Code, Linux.">
+## About me
 
-<a href="https://github.com/Lechguer/RifAccess"><img src="./assets/rifaccess.svg" width="100%" alt="RifAccess on GitHub. A geospatial decision-support platform for access to schools and healthcare in rural northern Morocco."></a>
+I'm a Data & Software Engineering student at **INSEA, Morocco**, interested in building reliable data systems and software that solves real-world problems.
 
-<a href="https://github.com/Lechguer/Github_Ecosystem_Analytics"><img src="./assets/github-ecosystem.svg" width="100%" alt="GitHub Ecosystem Analytics on GitHub. An end-to-end ELT pipeline feeding a tested star schema in PostgreSQL."></a>
+My focus is on the journey from raw data to meaningful insights: data ingestion, transformation, modeling, quality and geospatial analytics.
 
-<img src="./assets/footer.svg" width="100%" alt="Build useful systems, learn continuously, and explore the world along the way.">
+## Selected projects
 
-<details>
-<summary>Read the text version</summary>
+### 01 / [GitHub Ecosystem Analytics](https://github.com/Lechguer/Github_Ecosystem_Analytics)
 
-# Zakaria Lechguer
+**End-to-end data engineering · Analytics engineering**
 
-**Data &amp; Software Engineering** · INSEA · Rabat, Morocco · Open to internships
+An ELT pipeline that turns GitHub activity from DuckDB, dbt-core and Airflow into analytics-ready data.
 
-[LinkedIn](https://www.linkedin.com/in/zakaria-lechguer-3213ab289) · [GitHub](https://github.com/Lechguer)
+<img src="./assets/pipeline.svg" alt="GitHub REST API to PostgreSQL raw data, dbt transformations and star schema; Dagster orchestration and GitHub Actions CI" width="100%" />
 
-## About
+| Data modeling | Data quality | Automation |
+| --- | --- | --- |
+| Star schema, SCD Type 2, incremental facts | 33 tests | Dagster orchestration, GitHub Actions CI |
 
-Engineering student building reliable data systems and meaningful software, with a strong interest in how geospatial analysis helps people make decisions about the places they live.
+`Python` · `SQL` · `PostgreSQL` · `dbt` · `Dagster` · `GitHub Actions`
 
-**Focus** · Data engineering, software development, geospatial data, data analysis.
+[Explore the repository ↗](https://github.com/Lechguer/Github_Ecosystem_Analytics)
 
-## Tech stack
+### 02 / [RifAccess](https://github.com/Lechguer/RifAccess)
 
-- **Languages** · Python, C, C++, Java, JavaScript
-- **Data &amp; databases** · PostgreSQL, MySQL, SQL, QGIS
-- **Tools** · Docker, Git, GitHub, VS Code, Linux
+**Geospatial analytics · Decision support · Team project**
 
-## Featured projects
+A platform designed to study access to schools and healthcare in rural communities across the Tanger–Tétouan–Al Hoceïma region of Morocco.
 
-**[RifAccess](https://github.com/Lechguer/RifAccess)** · A geospatial decision-support platform to analyze and improve access to education and healthcare in rural areas of the Tanger-Tétouan-Al Hoceïma region. My teammates and I combine village locations, road networks, and facility data in a map that compares access across communes.
+The project combines village locations, road networks and public facility data to compare accessibility across communes and support more informed decisions.
 
-**[GitHub Ecosystem Analytics](https://github.com/Lechguer/Github_Ecosystem_Analytics)** · An end-to-end ELT pipeline that extracts activity data from the GitHub REST API for `duckdb`, `dbt-core` and `airflow`, models it into a star schema in PostgreSQL with dbt (SCD Type 2, incremental facts, 33 tests), and orchestrates everything with Dagster and GitHub Actions CI.
+<img src="./assets/geospatial.svg" alt="Village locations, road networks and facility data combined into accessibility analysis" width="100%" />
 
-*Build useful systems, learn continuously, and explore the world along the way.*
+[Explore the repository ↗](https://github.com/Lechguer/RifAccess)
 
-</details>
+## Technical toolkit
+
+| Domain | Technologies |
+| --- | --- |
+| Data engineering | Python, SQL, dbt, Dagster |
+| Databases & GIS | PostgreSQL, MySQL, QGIS |
+| Software development | C, C++, Java, JavaScript |
+| Development & automation | Docker, Git, GitHub, GitHub Actions, Linux, VS Code |
+
+## Let's connect
+
+I'm open to internships, collaborative projects and opportunities to grow as a data engineer.
+
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/zakaria-lechguer-3213ab289)
+
+---
+
+<div align="center"><sub>Build useful systems. Keep learning. Stay curious.</sub></div>
