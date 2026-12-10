@@ -41,14 +41,14 @@
 <table>
   <tr>
     <td width="40%" valign="middle">
-      <a href="https://github.com/Lechguer/RifAccess"><img src="./assets/illustrations/rifaccess.png" width="100%" alt="Conceptual illustration of a rural mountain landscape with roads, villages, a school and a health centre with access zones. Not a real analytical map."></a>
+      <a href="https://github.com/RifAccess/RifAccess_1"><img src="./assets/illustrations/rifaccess.png" width="100%" alt="Conceptual illustration of a rural mountain landscape with roads, villages, a school and a health centre with access zones. Not a real analytical map."></a>
     </td>
     <td width="60%" valign="middle">
       <img src="./assets/ui/tag-geospatial.svg" height="30" alt="Geospatial analytics">
-      <h3><a href="https://github.com/Lechguer/RifAccess">RifAccess</a></h3>
+      <h3><a href="https://github.com/RifAccess/RifAccess_1">RifAccess</a></h3>
       <p>A geospatial decision-support platform to analyze access to education and healthcare in rural northern Morocco. Team project covering the 3,017 douars of the Tanger-Tétouan-Al Hoceïma region, built on RGPH 2024 census data, OpenStreetMap roads and network distances.</p>
       <p><code>Python</code> <code>GeoPandas</code> <code>PostgreSQL / PostGIS</code> <code>NetworkX</code> <code>OpenStreetMap</code> <code>QGIS</code></p>
-      <p><a href="https://github.com/Lechguer/RifAccess">View repository →</a></p>
+      <p><a href="https://github.com/RifAccess/RifAccess_1">View repository →</a></p>
     </td>
   </tr>
 </table>
