@@ -1,36 +1,19 @@
-<!--
-  Profile README · Zakaria Lechguer
-  Illustrations: self-contained SVG with SMIL data-flow animations (assets/illustrations/*.svg).
-  GIF twins of each illustration live next to them, same name, as a drop-in fallback.
-  All text is HTML/Markdown; images carry only what is also said in their alt text.
--->
+<!-- Wide screens load the 1000-unit SVGs; under 640 px the <picture> elements load the -mobile variants. Illustrations are the original PNGs. -->
+
+<p><picture><source media="(max-width: 640px)" srcset="./assets/ui/identity-mobile.svg"><img src="./assets/ui/identity.svg" width="54.5%" alt="Zakaria Lechguer. Data and Software Engineering Student. INSEA, Rabat, Morocco. Designing reliable data systems, scalable pipelines, and meaningful architectures. Open to internships."></picture><img src="./assets/illustrations/hero-data-architecture.png" width="44.5%" alt="Conceptual illustration of a data architecture: sources flow into a transformation layer, then storage, then analytics dashboards."></p>
+
+<p>
+<a href="https://github.com/Lechguer"><img src="./assets/ui/link-github.svg" height="40" alt="GitHub profile"></a>&nbsp;
+<a href="https://www.linkedin.com/in/zakaria-lechguer-3213ab289"><img src="./assets/ui/link-linkedin.svg" height="40" alt="LinkedIn profile"></a>
+</p>
 
 <table>
   <tr>
-    <td width="46%" valign="middle">
-      <h1>Zakaria Lechguer</h1>
-      <p><strong>Data &amp; Software Engineering Student</strong><br>
-      <sub>INSEA · Rabat, Morocco</sub></p>
-      <p>Designing reliable data systems, scalable pipelines, and meaningful architectures.</p>
-      <p><sub>● Open to internships</sub></p>
-      <p>
-        <a href="https://github.com/Lechguer"><img src="./assets/ui/link-github.svg" height="36" alt="GitHub profile"></a>&nbsp;
-        <a href="https://www.linkedin.com/in/zakaria-lechguer-3213ab289"><img src="./assets/ui/link-linkedin.svg" height="36" alt="LinkedIn profile"></a>
-      </p>
-    </td>
-    <td width="54%" valign="middle">
-      <img src="./assets/illustrations/hero.svg" width="100%" alt="Animated architecture diagram: APIs, events and files are ingested, transformed and validated, then stored and served. Data packets move along the connections.">
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="48%" valign="top">
       <h3>About</h3>
       <p>Data &amp; Software Engineering student at INSEA, Rabat. I enjoy building reliable data systems end to end, from ingestion and modeling to data quality, and using geospatial analysis to support real decisions.</p>
     </td>
-    <td width="50%" valign="top">
+    <td width="52%" valign="top">
       <h3>Current focus</h3>
       <p>What I am learning and working on now:</p>
       <p><code>Data Engineering</code> <code>Data Architecture</code> <code>ETL / ELT</code> <code>Geospatial Analytics</code> <code>Distributed Systems</code> <code>System Design</code></p>
@@ -38,17 +21,15 @@
   </tr>
 </table>
 
-## Selected Projects
-
-<sub>A few projects that reflect my interests and current focus.</sub>
+<p><picture><source media="(max-width: 640px)" srcset="./assets/ui/section-projects-mobile.svg"><img src="./assets/ui/section-projects.svg" width="100%" alt="Selected Projects. A few projects that reflect my interests and current focus."></picture></p>
 
 <table>
   <tr>
-    <td width="50%" valign="middle">
-      <a href="https://github.com/Lechguer/morocco-macro-intelligence"><img src="./assets/illustrations/morocco-macro-intelligence.svg" width="100%" alt="Conceptual animation: public sources and time series flow into a data model of indicators, then into economic trend charts. Not real statistics."></a>
+    <td width="40%" valign="middle">
+      <a href="https://github.com/Lechguer/morocco-macro-intelligence"><img src="./assets/illustrations/morocco-macro-intelligence.png" width="100%" alt="Conceptual illustration of an economic dashboard with a map of Morocco, line and bar charts. Not real statistics."></a>
     </td>
-    <td width="50%" valign="middle">
-      <sub>01</sub>&nbsp;&nbsp;<img src="./assets/ui/tag-data-platform.svg" height="26" alt="Data platform" align="top">
+    <td width="60%" valign="middle">
+      <img src="./assets/ui/tag-data-platform.svg" height="30" alt="Data platform">
       <h3><a href="https://github.com/Lechguer/morocco-macro-intelligence">Morocco Macro Intelligence</a></h3>
       <p>Exploring Moroccan macroeconomic indicators and transforming public data into useful insights. It collects official HCP price bulletins, models four price indices with dbt in DuckDB and explains them in a Dash dashboard. Built during my HCP internship; not an official HCP product.</p>
       <p><code>Python</code> <code>DuckDB</code> <code>dbt</code> <code>Dagster</code> <code>Plotly Dash</code> <code>Docker</code></p>
@@ -59,11 +40,11 @@
 
 <table>
   <tr>
-    <td width="50%" valign="middle">
-      <a href="https://github.com/Lechguer/RifAccess"><img src="./assets/illustrations/rifaccess.svg" width="100%" alt="Conceptual animation: points travel along a stylised road network across terrain, from a village to a school and a health centre. Illustrative only, not a real map or project result."></a>
+    <td width="40%" valign="middle">
+      <a href="https://github.com/Lechguer/RifAccess"><img src="./assets/illustrations/rifaccess.png" width="100%" alt="Conceptual illustration of a rural mountain landscape with roads, villages, a school and a health centre with access zones. Not a real analytical map."></a>
     </td>
-    <td width="50%" valign="middle">
-      <sub>02</sub>&nbsp;&nbsp;<img src="./assets/ui/tag-geospatial.svg" height="26" alt="Geospatial analytics" align="top">
+    <td width="60%" valign="middle">
+      <img src="./assets/ui/tag-geospatial.svg" height="30" alt="Geospatial analytics">
       <h3><a href="https://github.com/Lechguer/RifAccess">RifAccess</a></h3>
       <p>A geospatial decision-support platform to analyze access to education and healthcare in rural northern Morocco. Team project covering the 3,017 douars of the Tanger-Tétouan-Al Hoceïma region, built on RGPH 2024 census data, OpenStreetMap roads and network distances.</p>
       <p><code>Python</code> <code>GeoPandas</code> <code>PostgreSQL / PostGIS</code> <code>NetworkX</code> <code>OpenStreetMap</code> <code>QGIS</code></p>
@@ -74,11 +55,11 @@
 
 <table>
   <tr>
-    <td width="50%" valign="middle">
-      <a href="https://github.com/Lechguer/Github_Ecosystem_Analytics"><img src="./assets/illustrations/github-ecosystem-analytics.svg" width="100%" alt="Conceptual animation: commits, issues and pull requests flow through an ELT pipeline into fact tables linked to repository and date dimensions."></a>
+    <td width="40%" valign="middle">
+      <a href="https://github.com/Lechguer/Github_Ecosystem_Analytics"><img src="./assets/illustrations/github-ecosystem-analytics.png" width="100%" alt="Conceptual illustration of activity data flowing through a transformation layer into a star schema."></a>
     </td>
-    <td width="50%" valign="middle">
-      <sub>03</sub>&nbsp;&nbsp;<img src="./assets/ui/tag-analytics-engineering.svg" height="26" alt="Analytics engineering" align="top">
+    <td width="60%" valign="middle">
+      <img src="./assets/ui/tag-analytics-engineering.svg" height="30" alt="Analytics engineering">
       <h3><a href="https://github.com/Lechguer/Github_Ecosystem_Analytics">GitHub Ecosystem Analytics</a></h3>
       <p>An end-to-end ELT pipeline that extracts GitHub activity data and models it into a tested PostgreSQL star schema, with SCD Type 2, incremental facts and 33 dbt tests, orchestrated by Dagster with GitHub Actions CI.</p>
       <p><code>GitHub REST API</code> <code>Python</code> <code>PostgreSQL</code> <code>dbt</code> <code>Dagster</code> <code>GitHub Actions</code></p>
@@ -87,63 +68,33 @@
   </tr>
 </table>
 
-## Technical Toolkit
+<p><picture><source media="(max-width: 640px)" srcset="./assets/ui/section-toolkit-mobile.svg"><img src="./assets/ui/section-toolkit.svg" width="100%" alt="Technical Toolkit. Tools I have used to build, process and run data systems."></picture></p>
 
-<sub>Tools I have used to build, process and run data systems.</sub>
+<p><picture><source media="(max-width: 640px)" srcset="./assets/ui/toolkit-mobile.svg"><img src="./assets/ui/toolkit.svg" width="100%" alt="Languages: Python, C, C++, Java, JavaScript. Data and databases: PostgreSQL, MySQL, SQL, QGIS. Tools: Docker, Git, GitHub, VS Code, Linux. Used in projects: dbt, Dagster, DuckDB, PostGIS, GitHub Actions."></picture></p>
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <img src="./assets/icons/languages.svg" width="28" height="28" alt=""><br>
-      <strong>Languages</strong>
-      <p><code>Python</code> <code>C</code> <code>C++</code> <code>Java</code> <code>JavaScript</code></p>
-    </td>
-    <td width="25%" valign="top">
-      <img src="./assets/icons/databases.svg" width="28" height="28" alt=""><br>
-      <strong>Data &amp; databases</strong>
-      <p><code>PostgreSQL</code> <code>MySQL</code> <code>SQL</code> <code>QGIS</code></p>
-    </td>
-    <td width="25%" valign="top">
-      <img src="./assets/icons/tools.svg" width="28" height="28" alt=""><br>
-      <strong>Tools</strong>
-      <p><code>Docker</code> <code>Git</code> <code>GitHub</code> <code>VS Code</code> <code>Linux</code></p>
-    </td>
-    <td width="25%" valign="top">
-      <img src="./assets/icons/projects.svg" width="28" height="28" alt=""><br>
-      <strong>Used in projects</strong>
-      <p><code>dbt</code> <code>Dagster</code> <code>DuckDB</code> <code>PostGIS</code> <code>GitHub Actions</code></p>
-    </td>
-  </tr>
-</table>
+<p><picture><source media="(max-width: 640px)" srcset="./assets/ui/section-principles-mobile.svg"><img src="./assets/ui/section-principles.svg" width="100%" alt="Engineering Principles. The mindset I aim for when I design and build systems."></picture></p>
 
-## Engineering Principles
+<p><picture><source media="(max-width: 640px)" srcset="./assets/ui/principles-mobile.svg"><img src="./assets/ui/principles.svg" width="100%" alt="Reliability: build dependable, fault-tolerant systems that deliver trustworthy data. Scalability: design systems that grow with data, users and real workloads. Maintainability: keep architecture modular, understandable and easy to evolve."></picture></p>
 
-<sub>The mindset I aim for when I design and build systems.</sub>
+<p><picture><source media="(max-width: 640px)" srcset="./assets/ui/footer-mobile.svg"><img src="./assets/ui/footer.svg" width="100%" alt="Always learning. Always building."></picture></p>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="./assets/icons/reliability.svg" width="28" height="28" alt=""><br>
-      <strong>Reliability</strong><br>
-      <sub>Build dependable, fault-tolerant systems that deliver trustworthy data.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="./assets/icons/scalability.svg" width="28" height="28" alt=""><br>
-      <strong>Scalability</strong><br>
-      <sub>Design systems that grow with data, users and real workloads.</sub>
-    </td>
-    <td width="34%" valign="top">
-      <img src="./assets/icons/maintainability.svg" width="28" height="28" alt=""><br>
-      <strong>Maintainability</strong><br>
-      <sub>Keep architecture modular, understandable and easy to evolve.</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-<p align="center">
-  <sub>Always learning. Always building.</sub><br><br>
-  <a href="https://github.com/Lechguer"><img src="./assets/ui/link-github.svg" height="32" alt="GitHub profile"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/zakaria-lechguer-3213ab289"><img src="./assets/ui/link-linkedin.svg" height="32" alt="LinkedIn profile"></a>
+<p>
+<a href="https://github.com/Lechguer"><img src="./assets/ui/link-github.svg" height="40" alt="GitHub profile"></a>&nbsp;
+<a href="https://www.linkedin.com/in/zakaria-lechguer-3213ab289"><img src="./assets/ui/link-linkedin.svg" height="40" alt="LinkedIn profile"></a>
 </p>
+
+<details>
+<summary>Toolkit and principles as text</summary>
+
+**Languages**: Python, C, C++, Java, JavaScript
+**Data & databases**: PostgreSQL, MySQL, SQL, QGIS
+**Tools**: Docker, Git, GitHub, VS Code, Linux
+**Used in projects**: dbt, Dagster, DuckDB, PostGIS, GitHub Actions
+
+**Reliability**: build dependable, fault-tolerant systems that deliver trustworthy data.
+**Scalability**: design systems that grow with data, users and real workloads.
+**Maintainability**: keep architecture modular, understandable and easy to evolve.
+
+[GitHub](https://github.com/Lechguer) · [LinkedIn](https://www.linkedin.com/in/zakaria-lechguer-3213ab289)
+
+</details>
